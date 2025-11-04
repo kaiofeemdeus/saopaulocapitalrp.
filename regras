@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>São Paulo Capital RP</title>
+  <style>
+    /* ====== ESTILO GERAL ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background-color: #0b0b0b;
+      color: #e5e5e5;
+      line-height: 1.6;
+    }
+
+    /* ====== CABEÇALHO ====== */
+    header {
+      background: linear-gradient(90deg, #ff0044, #6600ff);
+      text-align: center;
+      padding: 40px 10px;
+      color: #fff;
+      letter-spacing: 1px;
+      border-bottom: 3px solid #ff0044;
+    }
+    header h1 {
+      font-size: 2.4em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    /* ====== MENU ====== */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #111;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #e5e5e5;
+      text-decoration: none;
+      padding: 15px 25px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+    nav a:hover {
+      background-color: #ff0044;
+      color: #fff;
+    }
+
+    /* ====== CONTEÚDO ====== */
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      color: #ff0044;
+      border-left: 4px solid #ff0044;
+      padding-left: 10px;
+      margin-bottom: 20px;
+    }
+    section ul {
+      list-style: none;
+      margin-left: 10px;
+    }
+    section ul li {
+      background-color: #111;
+      margin-bottom: 10px;
+      padding: 12px;
+      border-radius: 6px;
+      border-left: 3px solid #ff0044;
+    }
+
+    /* ====== RODAPÉ ====== */
+    footer {
+      background-color: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9em;
+      border-top: 1px solid #222;
+    }
+
+    /* ====== RESPONSIVIDADE ====== */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        border-bottom: 1px solid #222;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>São Paulo Capital RP</h1>
+    <p>Servidor de Roleplay Realista • Versão 2.0</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">🏠 Início</a>
+    <a href="#regras">📜 Regras Gerais</a>
+    <a href="#faccoes">👥 Facções</a>
+    <a href="#policia">🚓 Polícia</a>
+    <a href="#criminosos">💀 Criminosos</a>
+    <a href="#medicos">🏥 Médicos</a>
+    <a href="#staff">🛡️ Staff</a>
+    <a href="#contato">💬 Contato</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bem-vindo ao São Paulo Capital RP</h2>
+    <p>Nosso objetivo é proporcionar uma experiência imersiva e realista de Roleplay ambientada em São Paulo. Todas as ações devem respeitar as regras e os princípios de convivência. Leia com atenção antes de jogar.</p>
+  </section>
+
+  <section id="regras">
+    <h2>📜 Regras Gerais</h2>
+    <ul>
+      <li><b>Power Gaming (PG):</b> Realizar ações impossíveis na vida real.</li>
+      <li><b>Meta Gaming (MG):</b> Usar informações externas ao RP.</li>
+      <li><b>Random Deathmatch (RDM):</b> Agredir ou matar sem motivo RP válido.</li>
+      <li><b>Vehicle Deathmatch (VDM):</b> Usar veículos para atropelar sem RP.</li>
+      <li><b>Combat Logging:</b> Sair do jogo para evitar consequências.</li>
+      <li><b>Fear RP:</b> Demonstre medo real em situações de risco.</li>
+      <li><b>Value of Life:</b> Valorize a vida do personagem.</li>
+      <li><b>Exploit/Bug Abuse:</b> Proibido usar bugs para vantagem.</li>
+      <li><b>Racismo / Ofensas:</b> Tolerância zero a preconceito ou ódio.</li>
+      <li><b>Stream Sniping:</b> Proibido assistir lives para obter vantagem.</li>
+    </ul>
+  </section>
+
+  <section id="faccoes">
+    <h2>👥 Regras de Facções</h2>
+    <ul>
+      <li>Apenas líderes podem recrutar novos membros.</li>
+      <li>Respeite hierarquia e funções dentro da facção.</li>
+      <li>Uniformes ou identificação são obrigatórios em ações oficiais.</li>
+      <li>Uso de veículos e armas da facção fora do RP é proibido.</li>
+      <li>Guerras devem ter motivo RP válido e autorização da staff.</li>
+    </ul>
+  </section>
+
+  <section id="policia">
+    <h2>🚓 Regras da Polícia</h2>
+    <ul>
+      <li>Conduta exemplar e respeito à hierarquia.</li>
+      <li>Prender apenas com provas e contexto RP.</li>
+      <li>Armas letais só em último caso.</li>
+      <li>Operações devem ser previamente organizadas e registradas.</li>
+      <li>Corrupção interna deve ter autorização da administração.</li>
+    </ul>
+  </section>
+
+  <section id="criminosos">
+    <h2>💀 Regras dos Criminosos</h2>
+    <ul>
+      <li>Assaltos e sequestros exigem ao menos 2 policiais online.</li>
+      <li>Proibido assaltar novatos (menos de 2h de jogo).</li>
+      <li>Deve haver motivo RP para qualquer ação criminosa.</li>
+      <li>Não matar reféns sem motivo RP válido.</li>
+      <li>Após fuga ou morte, aguarde 30 minutos antes de nova ação.</li>
+    </ul>
+  </section>
+
+  <section id="medicos">
+    <h2>🏥 Regras dos Médicos / Hospital</h2>
+    <ul>
+      <li>Atender a todos igualmente, sem distinção de facção.</li>
+      <li>Proibido portar armas durante o expediente.</li>
+      <li>Respeitar o RP de ferimentos — não reviver em combate.</li>
+      <li>Proibido envolvimento em atividades ilegais.</li>
+      <li>Emergências devem ser priorizadas por gravidade.</li>
+    </ul>
+  </section>
+
+  <section id="staff">
+    <h2>🛡️ Regras da Staff / Administração</h2>
+    <ul>
+      <li>Staff deve ser imparcial e respeitosa em todas as situações.</li>
+      <li>Proibido uso de poderes administrativos em RP.</li>
+      <li>Decisões devem ser comunicadas de forma clara e educada.</li>
+      <li>Staff não participa de ações RP enquanto em serviço.</li>
+      <li>Abuso de poder resultará em expulsão imediata.</li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>💬 Contato / Discord</h2>
+    <p>Tem dúvidas, denúncias ou sugestões? Entre no nosso servidor oficial do Discord:</p>
+    <p><a href="#" style="color:#ff0044; text-decoration:none;">👉 Clique aqui para entrar no Discord</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 São Paulo Capital RP — Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
